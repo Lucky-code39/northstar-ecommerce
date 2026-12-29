@@ -1,0 +1,33 @@
+# Build output
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE and editor files
+.idea/
+*.iml
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local database exports
+*.log
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper binary is downloaded automatically
+.mvn/wrapper/maven-wrapper.jar

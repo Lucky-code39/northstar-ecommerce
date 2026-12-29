@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Java / Maven
+**/target/
+
+
+# Node / Vite
+**/node_modules/
+**/dist/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# Logs, dumps and local backups
+*.log
+*.sql
+*.sql.gz
+*.dump
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local certificates
+backend/certs/
