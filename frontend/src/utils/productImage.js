@@ -22,7 +22,7 @@ const LOCAL_PRODUCT_IMAGES = {
   "Mens Cotton T-Shirt": "/product-images/Mens Cotton T-Shirt.avif",
   "Mens Polo T-Shirt": "/product-images/Mens Polo T-Shirt.webp",
   "Mens Formal Shirt": "/product-images/Mens Formal Shirt.jpeg",
-  "Mens Casual Shirt": "/product-images/Mens Casual Shirt.jpg",
+  "Mens Casual Shirt": "/product-images/Mens Casual Shirt.jpeg",
   "Mens Slim Fit Jeans": "/product-images/Mens Slim Fit Jeans.jpeg",
   "Mens Regular Fit Jeans": "/product-images/Mens Regular Fit Jeans.jpeg",
   "Mens Chino Trousers": "/product-images/Mens Chino Trousers.jpeg",

@@ -2,16 +2,14 @@
 package com.lucky.ecommerce_api.repository;
 
 import com.lucky.ecommerce_api.entity.Product;
-import jakarta.persistence.LockModeType;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
-import java.math.BigDecimal;
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
+import java.math.BigDecimal;
 import java.util.Optional;
 
 public interface ProductRepository extends JpaRepository<Product, Long> {
@@ -54,7 +52,11 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
             Pageable pageable
     );
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("SELECT p FROM Product p WHERE p.id = :productId")
-    Optional<Product> findByIdForUpdate(@Param("productId") Long productId);
+    @Query(
+            value = "SELECT * FROM products WHERE id = :productId FOR UPDATE",
+            nativeQuery = true
+    )
+    Optional<Product> findByIdForUpdate(
+            @Param("productId") Long productId
+    );
 }
