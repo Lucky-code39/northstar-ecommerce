@@ -264,6 +264,25 @@ The deployed backend uses HTTPS-compatible refresh-token cookies and production-
 
 ---
 
+## Screenshots
+
+### Storefront
+![Northstar Storefront](screenshots/storefront.png)
+
+### Product Details
+![Product Details](screenshots/product-details.png)
+
+### Checkout
+![Checkout](screenshots/checkout.png)
+
+### Order History
+![Order History](screenshots/order-history.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+---
+
 ## Author
 
 **Lucky Raheja**
